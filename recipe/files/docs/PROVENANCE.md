@@ -1,4 +1,4 @@
-# Provenance — CrowdSec (`v1.8.2-CE-ubuntu24.04-r7`)
+# Provenance — CrowdSec (`v1.8.2-CE-ubuntu24.04-r8`)
 
 Every item below is copied from a record in this archive; the record is named in brackets.
 
@@ -13,18 +13,18 @@ Every item below is copied from a record in this archive; the record is named in
 
 - Method: `source-rebuild-go`; base image `ubuntu:24.04`
 - Compiled with `--network=none` from vendored source, dependencies and base images; BuildKit pinned to `moby/buildkit:v0.31.2` (shipped in `toolchain/`).
-- SOURCE_DATE_EPOCH: `1795672783` [`SOURCE_DATE_EPOCH.txt`]
+- SOURCE_DATE_EPOCH: `1796190636` [`SOURCE_DATE_EPOCH.txt`]
 - Frozen inputs: [`docs/provenance/FREEZE_MANIFEST.json`], build recipe: [`docs/provenance/BUILD_RECIPE.json`].
 
 ## Output
 
-- Published image: `readystack/crowdsec:v1.8.2-CE-ubuntu24.04-r7` — index digest `sha256:4d241271092109f3c3d1cb6023b23f0632a9e66121dddbb6fbf88cec569e73e7` [`docs/provenance/LOCKED_DIGEST.txt`]
-- linux/amd64 image digest `sha256:507e3baa7d02303f47b4d5e8af70451ce47bcd454bb1775f9fed167cf2de30cb` — reproduced from this archive before publishing [`docs/provenance/REPRO_VERIFICATION.json`].
+- Published image: `readystack/crowdsec:v1.8.2-CE-ubuntu24.04-r8` — index digest `sha256:e433854df42fb977fd40bc23321cf161bb78742fc8d8ea503a4b58ed7dafc096` [`docs/provenance/LOCKED_DIGEST.txt`]
+- linux/amd64 image digest `sha256:2ec766bcd5a608ed1ac810e5b8b66a1034e2c319d5a4d632d60c846daba9249b` — reproduced from this archive before publishing [`docs/provenance/REPRO_VERIFICATION.json`].
 
 ## Attestations and signature
 
 - SBOM + SLSA provenance attached to the image: attached: an SPDX SBOM and SLSA v1 provenance [`docs/provenance/SCOUT_VERDICT.json`]
-- cosign signature by the ReadyStack release key: verified before publishing. Check it: `cosign verify --key https://readystack.dev/keys/cosign.pub readystack/crowdsec:v1.8.2-CE-ubuntu24.04-r7`
+- cosign signature by the ReadyStack release key: verified before publishing. Check it: `cosign verify --key https://readystack.dev/keys/cosign.pub readystack/crowdsec:v1.8.2-CE-ubuntu24.04-r8`
 
 ## Pinned inputs, and why
 
@@ -32,5 +32,5 @@ Every item below is copied from a record in this archive; the record is named in
 
 ## Build trail
 
-- How this release passed through the ReadyStack harness, record by record (every chain, drive, stage, review round, defect and check, each naming the record it is copied from): `ReadyStack-crowdsec-v1.8.2-CE-ubuntu24.04-r7.trail.json`, published beside this archive and signed with the release key (`ReadyStack-crowdsec-v1.8.2-CE-ubuntu24.04-r7.trail.json.sigstore`), and readable at https://readystack.dev/products/crowdsec/trail/v1.8.2-CE-ubuntu24.04-r7.
+- How this release passed through the ReadyStack harness, record by record (every chain, drive, stage, review round, defect and check, each naming the record it is copied from): `ReadyStack-crowdsec-v1.8.2-CE-ubuntu24.04-r8.trail.json`, published beside this archive and signed with the release key (`ReadyStack-crowdsec-v1.8.2-CE-ubuntu24.04-r8.trail.json.sigstore`), and readable at https://readystack.dev/products/crowdsec/trail/v1.8.2-CE-ubuntu24.04-r8.
 

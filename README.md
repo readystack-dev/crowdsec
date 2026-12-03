@@ -6,13 +6,13 @@
 
 # CrowdSec: ReadyStack build kit
 
-The offline build kit for the Docker image `readystack/crowdsec:v1.8.2-CE-ubuntu24.04-r7`. It holds what the image is built from (upstream source, base images, toolchain, pinned dependencies) and the documents, so the image can be rebuilt with no network access (`docker build --network=none`).
+The offline build kit for the Docker image `readystack/crowdsec:v1.8.2-CE-ubuntu24.04-r8`. It holds what the image is built from (upstream source, base images, toolchain, pinned dependencies) and the documents, so the image can be rebuilt with no network access (`docker build --network=none`).
 
-- Release: [v1.8.2-CE-ubuntu24.04-r7](https://github.com/readystack-dev/crowdsec/releases/tag/v1.8.2-CE-ubuntu24.04-r7)
-- Image: [`docker.io/readystack/crowdsec:v1.8.2-CE-ubuntu24.04-r7`](https://hub.docker.com/r/readystack/crowdsec/tags), manifest digest `sha256:507e3baa7d02303f47b4d5e8af70451ce47bcd454bb1775f9fed167cf2de30cb`
+- Release: [v1.8.2-CE-ubuntu24.04-r8](https://github.com/readystack-dev/crowdsec/releases/tag/v1.8.2-CE-ubuntu24.04-r8)
+- Image: [`docker.io/readystack/crowdsec:v1.8.2-CE-ubuntu24.04-r8`](https://hub.docker.com/r/readystack/crowdsec/tags), manifest digest `sha256:2ec766bcd5a608ed1ac810e5b8b66a1034e2c319d5a4d632d60c846daba9249b`
 - Product page: https://readystack.dev/products/crowdsec
 - Source and build recipe: https://readystack.dev/products/crowdsec/recipe
-- Build trail: https://readystack.dev/products/crowdsec/trail/v1.8.2-CE-ubuntu24.04-r7
+- Build trail: https://readystack.dev/products/crowdsec/trail/v1.8.2-CE-ubuntu24.04-r8
 - Defects: this repository's Issues (defects recorded from 25 November 2026 on) and https://readystack.dev/defects.html?product=crowdsec
 
 ## The image
@@ -31,12 +31,12 @@ From the upstream project's own description: https://github.com/crowdsecurity/cr
 
 ## This release
 
-- Docker Scout policy grade at release: **A** (94%), graded 2026-11-28 with `docker scout policy` (CLI 1.26.0, docker-default configuration).
+- Docker Scout policy grade at release: **A** (94%), graded 2026-12-02 with `docker scout policy` (CLI 1.26.0, docker-default configuration).
   - Docker Scout counts 96 packages with copyleft licences (GPL, LGPL, MPL), all of them operating-system packages (it counts only packages whose licence it can read; the SBOM lists every component).
 - Signed with ReadyStack's release key (fingerprint `04daa92344a52dbc`): https://readystack.dev/keys/cosign.pub.
 - Runs as a non-root user (`crowdsec`).
 - Attestations on the image: an SPDX SBOM and SLSA provenance v1.
-- Rebuilt from this kit with network egress blocked on 2026-11-27; the rebuilt image digest is the published one.
+- Rebuilt from this kit with network egress blocked on 2026-12-02; the rebuilt image digest is the published one.
 - Base: Ubuntu 24.04.
 
 The current grade, measured again every day, is on https://readystack.dev/products/crowdsec.
@@ -45,7 +45,7 @@ CrowdSec is distributed under its upstream licence (MIT); the kit contains upstr
 
 ## Download
 
-From the [v1.8.2-CE-ubuntu24.04-r7 release](https://github.com/readystack-dev/crowdsec/releases/tag/v1.8.2-CE-ubuntu24.04-r7): `ReadyStack-crowdsec-v1.8.2-CE-ubuntu24.04-r7.tar.gz` (482.3 MB), SHA-256 `9c87558d9d74123660eb056ac9353b6dd697dde2d61f2a4bdc77873a62d152e1`.
+From the [v1.8.2-CE-ubuntu24.04-r8 release](https://github.com/readystack-dev/crowdsec/releases/tag/v1.8.2-CE-ubuntu24.04-r8): `ReadyStack-crowdsec-v1.8.2-CE-ubuntu24.04-r8.tar.gz` (481.4 MB), SHA-256 `74d6bb23d93a0b7707169bbd5009f4dd5075a1ffeea0a71472caff09940c3fc2`.
 
 ```sh
 sha256sum --check --ignore-missing SHA256SUMS
@@ -57,18 +57,18 @@ The rebuild statement is signed with the ReadyStack release key. Check the signa
 
 ```sh
 cosign verify-blob --key https://readystack.dev/keys/cosign.pub \
-  --bundle ReadyStack-crowdsec-v1.8.2-CE-ubuntu24.04-r7.rebuild.json.sigstore ReadyStack-crowdsec-v1.8.2-CE-ubuntu24.04-r7.rebuild.json
+  --bundle ReadyStack-crowdsec-v1.8.2-CE-ubuntu24.04-r8.rebuild.json.sigstore ReadyStack-crowdsec-v1.8.2-CE-ubuntu24.04-r8.rebuild.json
 ```
 
 Unpack with `-p` so file modes are kept, then follow the kit's own README.md and docs/REBUILD.md:
 
 ```sh
-tar -xpzf ReadyStack-crowdsec-v1.8.2-CE-ubuntu24.04-r7.tar.gz
-cd v1.8.2-CE-ubuntu24.04-r7
+tar -xpzf ReadyStack-crowdsec-v1.8.2-CE-ubuntu24.04-r8.tar.gz
+cd v1.8.2-CE-ubuntu24.04-r8
 less README.md docs/REBUILD.md
 ```
 
-The build trail (`ReadyStack-crowdsec-v1.8.2-CE-ubuntu24.04-r7.trail.json`, signed the same way, and its Markdown copy) records how this release was built and checked.
+The build trail (`ReadyStack-crowdsec-v1.8.2-CE-ubuntu24.04-r8.trail.json`, signed the same way, and its Markdown copy) records how this release was built and checked.
 
 ## This repository
 
